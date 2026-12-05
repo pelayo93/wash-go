@@ -3,11 +3,11 @@
 // supabase function: mcp
 // Bundled from src/lib/mcp/index.ts by @lovable.dev/mcp-js.
 // src/lib/mcp/index.ts
-import { auth, defineMcp } from "npm:@lovable.dev/mcp-js@0.24.0";
+import { auth, defineMcp } from "npm:@lovable.dev/mcp-js@3.6.2";
 
 // src/lib/mcp/tools/list-active-rentals.ts
-import { createClient } from "npm:@supabase/supabase-js@^2.98.0";
-import { defineTool } from "npm:@lovable.dev/mcp-js@0.24.0";
+import { createClient } from "npm:@supabase/supabase-js@2.120.0";
+import { defineTool } from "npm:@lovable.dev/mcp-js@3.6.2";
 function db(ctx) {
   return createClient(process.env.SUPABASE_URL, process.env.SUPABASE_PUBLISHABLE_KEY, {
     global: { headers: { Authorization: `Bearer ${ctx.getToken()}` } },
@@ -36,9 +36,9 @@ var list_active_rentals_default = defineTool({
 });
 
 // src/lib/mcp/tools/list-rentals-by-date.ts
-import { createClient as createClient2 } from "npm:@supabase/supabase-js@^2.98.0";
-import { defineTool as defineTool2 } from "npm:@lovable.dev/mcp-js@0.24.0";
-import { z } from "npm:zod@^4.4.3";
+import { createClient as createClient2 } from "npm:@supabase/supabase-js@2.120.0";
+import { defineTool as defineTool2 } from "npm:@lovable.dev/mcp-js@3.6.2";
+import { z } from "npm:zod@^4.6.7";
 function db2(ctx) {
   return createClient2(process.env.SUPABASE_URL, process.env.SUPABASE_PUBLISHABLE_KEY, {
     global: { headers: { Authorization: `Bearer ${ctx.getToken()}` } },
@@ -72,9 +72,9 @@ var list_rentals_by_date_default = defineTool2({
 });
 
 // src/lib/mcp/tools/get-daily-summary.ts
-import { createClient as createClient3 } from "npm:@supabase/supabase-js@^2.98.0";
-import { defineTool as defineTool3 } from "npm:@lovable.dev/mcp-js@0.24.0";
-import { z as z2 } from "npm:zod@^4.4.3";
+import { createClient as createClient3 } from "npm:@supabase/supabase-js@2.120.0";
+import { defineTool as defineTool3 } from "npm:@lovable.dev/mcp-js@3.6.2";
+import { z as z2 } from "npm:zod@^4.6.7";
 function db3(ctx) {
   return createClient3(process.env.SUPABASE_URL, process.env.SUPABASE_PUBLISHABLE_KEY, {
     global: { headers: { Authorization: `Bearer ${ctx.getToken()}` } },
@@ -110,9 +110,9 @@ var get_daily_summary_default = defineTool3({
 });
 
 // src/lib/mcp/tools/search-clients.ts
-import { createClient as createClient4 } from "npm:@supabase/supabase-js@^2.98.0";
-import { defineTool as defineTool4 } from "npm:@lovable.dev/mcp-js@0.24.0";
-import { z as z3 } from "npm:zod@^4.4.3";
+import { createClient as createClient4 } from "npm:@supabase/supabase-js@2.120.0";
+import { defineTool as defineTool4 } from "npm:@lovable.dev/mcp-js@3.6.2";
+import { z as z3 } from "npm:zod@^4.6.7";
 function db4(ctx) {
   return createClient4(process.env.SUPABASE_URL, process.env.SUPABASE_PUBLISHABLE_KEY, {
     global: { headers: { Authorization: `Bearer ${ctx.getToken()}` } },
@@ -143,8 +143,8 @@ var search_clients_default = defineTool4({
 });
 
 // src/lib/mcp/tools/list-delivery-people.ts
-import { createClient as createClient5 } from "npm:@supabase/supabase-js@^2.98.0";
-import { defineTool as defineTool5 } from "npm:@lovable.dev/mcp-js@0.24.0";
+import { createClient as createClient5 } from "npm:@supabase/supabase-js@2.120.0";
+import { defineTool as defineTool5 } from "npm:@lovable.dev/mcp-js@3.6.2";
 function db5(ctx) {
   return createClient5(process.env.SUPABASE_URL, process.env.SUPABASE_PUBLISHABLE_KEY, {
     global: { headers: { Authorization: `Bearer ${ctx.getToken()}` } },
@@ -191,5 +191,5 @@ var mcp_default = defineMcp({
 });
 
 // lovable-mcp-supabase-entry.ts
-import { createSupabaseHandler } from "npm:@lovable.dev/mcp-js@0.24.0/stacks/supabase";
+import { createSupabaseHandler } from "npm:@lovable.dev/mcp-js@3.6.2/stacks/supabase";
 Deno.serve(createSupabaseHandler(mcp_default, { functionName: "mcp" }));
