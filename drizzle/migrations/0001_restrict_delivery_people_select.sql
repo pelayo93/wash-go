@@ -1,0 +1,1 @@
+DROP POLICY "Authenticated can view delivery_people" ON public.delivery_people;
