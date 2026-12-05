@@ -15,6 +15,13 @@
       "when": 1796449620174,
       "tag": "0001_restrict_delivery_people_select",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796449774254,
+      "tag": "0002_restrict_rentals_select_to_staff",
+      "breakpoints": true
     }
   ]
 }
