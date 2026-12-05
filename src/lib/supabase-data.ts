@@ -77,7 +77,7 @@ export async function updateRentalStatus(
   if (extras?.paymentPending !== undefined) updates.payment_pending = extras.paymentPending;
   const { error } = await supabase
     .from("rentals")
-    .update(updates)
+    .update(updates as any)
     .eq("id", id);
   if (error) throw error;
 }
